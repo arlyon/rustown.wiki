@@ -7,7 +7,7 @@ It is a game, using ECS and amethyst for large scale simulation.
 Some features that would be interesting:
 
 - highly parallel (amethyst w/ rayon)
-- compiling the game to wasm
+- cross platform (windows+linux via vulkan, macOS+iOS via metal, web via webGL)
 - supporting scripting / modding with wasm
 - simulating large quantities of entities (10,000s)
 - procedurally generated mega-world
