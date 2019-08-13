@@ -9,5 +9,6 @@ Some features that would be interesting:
 - highly parallel (amethyst w/ rayon)
 - compiling the game to wasm
 - supporting scripting / modding with wasm
-- simulating large quantities of entities (1000s)
+- simulating large quantities of entities (10,000s)
 - procedurally generated mega-world
+- simple AI
